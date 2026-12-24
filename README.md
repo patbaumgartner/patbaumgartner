@@ -31,7 +31,7 @@ If you attended one of my talks or workshops, you can find the code below — mo
 | 2 | [Workshop materials for optimizing Spring Boot applications for the cloud, covering startup time, memory use, Spring AOT, and JVM tuning.](https://github.com/patbaumgartner/deep-dive-spring-boot-in-the-cloud) |  | Devoxx BE 2025, NCA 2025, JavaLand 2026, Voxxed Days Amsterdam 2026 |
 | 3 | [Talk materials for Understanding Cloud Native Buildpacks.](https://github.com/patbaumgartner/talk-understanding-buildpacks) |  | JCON 2025, Devoxx GR 2026, JAVAZONE 2026, JChampion Conf 2026 |
 | 4 | [Talk materials for Building Modular Monoliths in the Real World.](https://github.com/patbaumgartner/talk-building-modular-monoliths-in-the-real-world) |  | BaselOne 2026, JAX 2026, Spring I/O 2026 |
-| 5 | [Talk materials for Spring Boot Observability in Practice.](https://github.com/patbaumgartner/talk-spring-boot-observability-in-practice) |  | W-JAX 2025, Voxxed Days CERN 2026 |
+| 5 | [Talk materials for Spring Boot Observability in Practice.](https://github.com/patbaumgartner/talk-spring-boot-observability-in-practice) |  | W-JAX 2025, Voxxed Days CERN 2026, Voxxed Days Ticino 2026 |
 | 6 | [Talk materials for Green Coding with Spring Boot.](https://github.com/patbaumgartner/talk-green-coding-with-spring-boot) |  | entwickler.de Summit 2025, JNation 2026 |
 | 7 | [Talk materials for Demystifying Spring Boot Magic.](https://github.com/patbaumgartner/talk-demystifying-spring-boot-magic) |  | Spring I/O 2025, JCON 2024, W-JAX 2022, DevDays Vilnius 2018, Adcubum Developer Conference 2026 |
 | 8 | [Talk materials for Agentic Patterns with Spring AI.](https://github.com/patbaumgartner/talk-agentic-patterns-with-spring-ai) |  | W-JAX 2026 |
